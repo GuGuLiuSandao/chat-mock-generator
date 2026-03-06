@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Generated outputs
+chat_history_1000.xlsx
+chat_history_1000_en.xlsx
+chat_history_1000.txt
